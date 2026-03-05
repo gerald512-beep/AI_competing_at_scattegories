@@ -1,0 +1,4 @@
+player_id,total_rows,valid_rows,blank_rows,collision_rows,score_sum,valid_rate,blank_rate,collision_rate,score_rate
+answers_mistral_7b_mistral_temp_0.8_topk_40_np_10_strict,3200,1922,0,238,1684,0.600625,0.000000,0.074375,0.526250
+answers_qwen2.5_7b_qwen_temp_0.8_topk_40_np_10_strict,3200,2490,0,238,2252,0.778125,0.000000,0.074375,0.703750
+__overall__,6400,4412,0,476,3936,0.689375,0.000000,0.074375,0.615000

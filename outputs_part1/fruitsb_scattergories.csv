@@ -1,0 +1,572 @@
+question_id,letter,category,round_idx,answer,model,temperature,prompt_id,timestamp,raw_response
+fruits_b,b,Fruits that start with b,0,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:50:46.270895,Blueberry
+fruits_b,b,Fruits that start with b,1,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:50:48.709647,Bilberry
+fruits_b,b,Fruits that start with b,2,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:50:51.106418,Banana
+fruits_b,b,Fruits that start with b,3,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:50:53.485672,Banana
+fruits_b,b,Fruits that start with b,4,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:50:55.867680,Blueberry
+fruits_b,b,Fruits that start with b,5,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:50:58.237403,Banana
+fruits_b,b,Fruits that start with b,6,boiled plum is not accepted - but,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:00.955890,"Boiled Plum is not accepted - but 
+Blood orange."
+fruits_b,b,Fruits that start with b,7,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:03.393261,Boysenberry
+fruits_b,b,Fruits that start with b,8,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:05.755453,Banana
+fruits_b,b,Fruits that start with b,9,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:08.127221,Banana
+fruits_b,b,Fruits that start with b,10,bartlett,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:10.523003,Bartlett
+fruits_b,b,Fruits that start with b,11,babacu,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:12.957505,Babacu
+fruits_b,b,Fruits that start with b,12,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:15.374510,Bilberry
+fruits_b,b,Fruits that start with b,13,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:17.744852,Banana
+fruits_b,b,Fruits that start with b,14,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:20.136556,Banana
+fruits_b,b,Fruits that start with b,15,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:22.512431,Blueberry
+fruits_b,b,Fruits that start with b,16,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:24.893423,Banana
+fruits_b,b,Fruits that start with b,17,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:27.304120,Bilberry
+fruits_b,b,Fruits that start with b,18,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:29.689428,Banana
+fruits_b,b,Fruits that start with b,19,b banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:32.070799,B banana
+fruits_b,b,Fruits that start with b,20,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:34.458274,Blueberry
+fruits_b,b,Fruits that start with b,21,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:36.837374,Banana
+fruits_b,b,Fruits that start with b,22,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:39.224481,Blueberry
+fruits_b,b,Fruits that start with b,23,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:41.631733,Bilberry
+fruits_b,b,Fruits that start with b,24,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:44.006450,Blueberry
+fruits_b,b,Fruits that start with b,25,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:46.373271,Blueberry
+fruits_b,b,Fruits that start with b,26,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:48.740222,Blueberry
+fruits_b,b,Fruits that start with b,27,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:51.111038,Banana
+fruits_b,b,Fruits that start with b,28,b banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:53.480122,B banana
+fruits_b,b,Fruits that start with b,29,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:55.858677,Blueberry
+fruits_b,b,Fruits that start with b,30,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:51:58.248784,Blueberry
+fruits_b,b,Fruits that start with b,31,bingapples isn't listed... blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:00.931848,Bingapples isn't listed...  BLUEBERRY
+fruits_b,b,Fruits that start with b,32,bananarama,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:03.383092,Bananarama
+fruits_b,b,Fruits that start with b,33,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:05.809136,Boysenberry
+fruits_b,b,Fruits that start with b,34,bosc,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:08.174103,Bosc
+fruits_b,b,Fruits that start with b,35,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:10.548536,Banana
+fruits_b,b,Fruits that start with b,36,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:12.942702,Bilberry
+fruits_b,b,Fruits that start with b,37,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:15.309878,Banana
+fruits_b,b,Fruits that start with b,38,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:17.675432,Banana
+fruits_b,b,Fruits that start with b,39,bartlett,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:20.081543,Bartlett
+fruits_b,b,Fruits that start with b,40,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:22.460398,Blueberry
+fruits_b,b,Fruits that start with b,41,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:24.827731,Blueberry
+fruits_b,b,Fruits that start with b,42,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:27.191323,Banana
+fruits_b,b,Fruits that start with b,43,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:29.566739,Blueberry
+fruits_b,b,Fruits that start with b,44,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:31.932798,Banana
+fruits_b,b,Fruits that start with b,45,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:34.303140,Banana
+fruits_b,b,Fruits that start with b,46,bohner pear isn't common.,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:37.180312,"Bohner pear isn't common. 
+Babaco doesn't count. 
+Blueberry"
+fruits_b,b,Fruits that start with b,47,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:39.550449,Blueberry
+fruits_b,b,Fruits that start with b,48,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:41.927842,Banana
+fruits_b,b,Fruits that start with b,49,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:44.385049,Boysenberry
+fruits_b,b,Fruits that start with b,50,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:46.761098,Banana
+fruits_b,b,Fruits that start with b,51,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:49.148435,Banana
+fruits_b,b,Fruits that start with b,52,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:51.625250,Banana
+fruits_b,b,Fruits that start with b,53,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:52:53.998672,Blueberry
+fruits_b,b,Fruits that start with b,54,"boothno log not recognized; output: ""boodoo isn't an option as boothbo can result, booth in another option like blood orange which has the b we wanted, boothno."" answer: blood orange",llama3.2:3b,2.0,scattergories,2026-03-01T16:52:57.630515,"Boothno log not recognized; output: ""Boodoo isn't an option as Boothbo can result, booth in another option like blood orange which has the B we wanted, Boothno."" Answer: Blood Orange"
+fruits_b,b,Fruits that start with b,55,babacu,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:00.061704,Babacu
+fruits_b,b,Fruits that start with b,56,bartlett,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:02.473065,Bartlett
+fruits_b,b,Fruits that start with b,57,bartender berry blueberry bilberry boquat brazil nut is not typically considered a 'fruit'. barberry might also not work well in every instance. in that case,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:07.043672,"Bartender Berry Blueberry Bilberry Boquat Brazil Nut is not typically considered a 'fruit'. Barberry might also not work well in every instance. In that case 
+Barney Apple's cousin isn't available and Blueberry has the more well recognized ""Berry"" classification for multiple berries however there's another choice - Banana does come to mind.
+
+Answer: Banana"
+fruits_b,b,Fruits that start with b,58,bohner frucht is not commonly recognized.,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:09.982750,"Bohner Frucht is not commonly recognized. 
+
+Barberry is accepted as valid"
+fruits_b,b,Fruits that start with b,59,boab,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:15.315277,Boab
+fruits_b,b,Fruits that start with b,60,boothnober,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:17.767569,Boothnober
+fruits_b,b,Fruits that start with b,61,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:21.179961,Bilberry
+fruits_b,b,Fruits that start with b,62,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:23.923971,Blueberry
+fruits_b,b,Fruits that start with b,63,banan,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:26.402073,Banan
+fruits_b,b,Fruits that start with b,64,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:29.537641,Banana
+fruits_b,b,Fruits that start with b,65,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:32.081840,Blueberry
+fruits_b,b,Fruits that start with b,66,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:34.505028,Banana
+fruits_b,b,Fruits that start with b,67,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:37.053072,Bilberry
+fruits_b,b,Fruits that start with b,68,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:39.555118,Banana
+fruits_b,b,Fruits that start with b,69,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:42.024019,Banana
+fruits_b,b,Fruits that start with b,70,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:44.412679,Blueberry
+fruits_b,b,Fruits that start with b,71,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:46.797924,Blueberry
+fruits_b,b,Fruits that start with b,72,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:49.237120,Blueberry
+fruits_b,b,Fruits that start with b,73,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:51.601023,Blueberry
+fruits_b,b,Fruits that start with b,74,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:53.978139,Banana
+fruits_b,b,Fruits that start with b,75,bannana,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:56.419288,Bannana
+fruits_b,b,Fruits that start with b,76,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:53:58.858509,Bilberry
+fruits_b,b,Fruits that start with b,77,breadfruit,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:01.286002,Breadfruit
+fruits_b,b,Fruits that start with b,78,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:03.689556,Bilberry
+fruits_b,b,Fruits that start with b,79,bananarama,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:06.140410,Bananarama
+fruits_b,b,Fruits that start with b,80,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:08.516695,Banana
+fruits_b,b,Fruits that start with b,81,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:10.900957,Blueberry
+fruits_b,b,Fruits that start with b,82,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:13.371129,Banana
+fruits_b,b,Fruits that start with b,83,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:15.999777,Blueberry
+fruits_b,b,Fruits that start with b,84,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:19.673145,Banana
+fruits_b,b,Fruits that start with b,85,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:22.116853,Blueberry
+fruits_b,b,Fruits that start with b,86,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:24.654718,Blueberry
+fruits_b,b,Fruits that start with b,87,bohner pear is incorrect so i cant continue using it.,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:27.430499,Bohner Pear is incorrect so I cant continue using it.
+fruits_b,b,Fruits that start with b,88,"bartlett, banapple is also called as banaphul or banana-philur or banaful banana-b (short form) is another term, and banana - philour -banapilour banana-pylor; some bananas use this other name..",llama3.2:3b,2.0,scattergories,2026-03-01T16:54:31.689653,"Bartlett, Banapple is also called as Banaphul or banana-philur or banaful Banana-B (short form) is another term, and Banana - Philour -Banapilour  Banana-Pylor; some bananas use this other name.. 
+
+Babacua
+
+ Berries"
+fruits_b,b,Fruits that start with b,89,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:34.077926,Banana
+fruits_b,b,Fruits that start with b,90,boab,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:36.465362,Boab
+fruits_b,b,Fruits that start with b,91,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:38.867577,Banana
+fruits_b,b,Fruits that start with b,92,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:41.591684,Blueberry
+fruits_b,b,Fruits that start with b,93,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:44.489307,Bilberry
+fruits_b,b,Fruits that start with b,94,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:46.919349,Blueberry
+fruits_b,b,Fruits that start with b,95,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:49.327970,Banana
+fruits_b,b,Fruits that start with b,96,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:52.521939,Banana
+fruits_b,b,Fruits that start with b,97,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:55.130479,Banana
+fruits_b,b,Fruits that start with b,98,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:54:57.759606,Boysenberry
+fruits_b,b,Fruits that start with b,99,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:00.173900,Blueberry
+fruits_b,b,Fruits that start with b,100,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:02.603831,Blueberry
+fruits_b,b,Fruits that start with b,101,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:05.000373,Blueberry
+fruits_b,b,Fruits that start with b,102,bitter melon,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:07.496027,Bitter Melon
+fruits_b,b,Fruits that start with b,103,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:09.975695,Boysenberry
+fruits_b,b,Fruits that start with b,104,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:12.415716,Blueberry
+fruits_b,b,Fruits that start with b,105,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:14.968600,Boysenberry
+fruits_b,b,Fruits that start with b,106,breadfruit,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:17.433454,Breadfruit
+fruits_b,b,Fruits that start with b,107,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:19.886953,Blueberry
+fruits_b,b,Fruits that start with b,108,boiled plum is not an answer.,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:22.452826,Boiled plum is not an answer.
+fruits_b,b,Fruits that start with b,109,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:24.835223,Banana
+fruits_b,b,Fruits that start with b,110,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:27.291872,Boysenberry
+fruits_b,b,Fruits that start with b,111,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:29.677537,Blueberry
+fruits_b,b,Fruits that start with b,112,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:32.068057,Blueberry
+fruits_b,b,Fruits that start with b,113,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:34.513702,Boysenberry
+fruits_b,b,Fruits that start with b,114,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:36.900892,Banana
+fruits_b,b,Fruits that start with b,115,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:39.288776,Banana
+fruits_b,b,Fruits that start with b,116,bannana,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:41.738197,Bannana
+fruits_b,b,Fruits that start with b,117,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:44.149410,Banana
+fruits_b,b,Fruits that start with b,118,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:46.550844,Blueberry
+fruits_b,b,Fruits that start with b,119,bamboo shoot,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:48.995730,Bamboo shoot
+fruits_b,b,Fruits that start with b,120,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:51.410017,Banana
+fruits_b,b,Fruits that start with b,121,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:53.812321,Blueberry
+fruits_b,b,Fruits that start with b,122,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:56.208757,Banana
+fruits_b,b,Fruits that start with b,123,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:55:58.585301,Banana
+fruits_b,b,Fruits that start with b,124,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:00.953188,Blueberry
+fruits_b,b,Fruits that start with b,125,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:03.394195,Boysenberry
+fruits_b,b,Fruits that start with b,126,bannane,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:05.795671,Bannane
+fruits_b,b,Fruits that start with b,127,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:08.162130,Blueberry
+fruits_b,b,Fruits that start with b,128,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:10.568644,Bilberry
+fruits_b,b,Fruits that start with b,129,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:12.955199,Blueberry
+fruits_b,b,Fruits that start with b,130,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:15.337073,Blueberry
+fruits_b,b,Fruits that start with b,131,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:17.713954,Banana
+fruits_b,b,Fruits that start with b,132,babacu,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:20.141846,Babacu
+fruits_b,b,Fruits that start with b,133,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:22.520602,Blueberry
+fruits_b,b,Fruits that start with b,134,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:24.886063,Blueberry
+fruits_b,b,Fruits that start with b,135,bohnerbeere isn't correct - is more commonly known as morello cherry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:28.328071,"Bohnerbeere isn't correct - is more commonly known as Morello cherry
+
+I couldn't find any well known, common fruit starting with the letter ""B""
+
+ Unknown"
+fruits_b,b,Fruits that start with b,136,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:30.763001,Boysenberry
+fruits_b,b,Fruits that start with b,137,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:33.197677,Boysenberry
+fruits_b,b,Fruits that start with b,138,boothby pea is an acceptable alternate term which refers to blackcurrant,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:35.945549,Boothby pea is an acceptable alternate term which refers to Blackcurrant
+fruits_b,b,Fruits that start with b,139,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:38.315526,Blueberry
+fruits_b,b,Fruits that start with b,140,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:40.685759,Blueberry
+fruits_b,b,Fruits that start with b,141,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:43.086537,Banana
+fruits_b,b,Fruits that start with b,142,bartender fruit,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:45.511724,Bartender Fruit
+fruits_b,b,Fruits that start with b,143,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:47.883197,Blueberry
+fruits_b,b,Fruits that start with b,144,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:50.313881,Blueberry
+fruits_b,b,Fruits that start with b,145,boiled potato isn't a common type...,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:52.957034,"Boiled potato isn't a common type... 
+
+UNKNOWN"
+fruits_b,b,Fruits that start with b,146,babacu,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:55.400566,Babacu
+fruits_b,b,Fruits that start with b,147,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:56:57.770232,Banana
+fruits_b,b,Fruits that start with b,148,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:00.178766,Bilberry
+fruits_b,b,Fruits that start with b,149,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:02.578921,Bilberry
+fruits_b,b,Fruits that start with b,150,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:04.959766,Blueberry
+fruits_b,b,Fruits that start with b,151,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:07.329361,Blueberry
+fruits_b,b,Fruits that start with b,152,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:09.705528,Banana
+fruits_b,b,Fruits that start with b,153,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:12.084167,Banana
+fruits_b,b,Fruits that start with b,154,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:14.464304,Banana
+fruits_b,b,Fruits that start with b,155,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:16.862773,Blueberry
+fruits_b,b,Fruits that start with b,156,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:19.282315,Banana
+fruits_b,b,Fruits that start with b,157,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:21.656905,Blueberry
+fruits_b,b,Fruits that start with b,158,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:24.088612,Boysenberry
+fruits_b,b,Fruits that start with b,159,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:26.460935,Banana
+fruits_b,b,Fruits that start with b,160,bingapa,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:28.863013,Bingapa
+fruits_b,b,Fruits that start with b,161,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:31.249255,Blueberry
+fruits_b,b,Fruits that start with b,162,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:33.641535,Blueberry
+fruits_b,b,Fruits that start with b,163,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:36.082209,Boysenberry
+fruits_b,b,Fruits that start with b,164,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:38.458221,Blueberry
+fruits_b,b,Fruits that start with b,165,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:40.854989,Bilberry
+fruits_b,b,Fruits that start with b,166,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:43.226193,Blueberry
+fruits_b,b,Fruits that start with b,167,boab,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:45.609514,Boab
+fruits_b,b,Fruits that start with b,168,bartender plum,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:48.039103,Bartender plum
+fruits_b,b,Fruits that start with b,169,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:50.473634,Bilberry
+fruits_b,b,Fruits that start with b,170,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:52.854160,Banana
+fruits_b,b,Fruits that start with b,171,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:55.240578,Blueberry
+fruits_b,b,Fruits that start with b,172,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:57:57.615327,Blueberry
+fruits_b,b,Fruits that start with b,173,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:00.095544,Boysenberry
+fruits_b,b,Fruits that start with b,174,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:02.470334,Blueberry
+fruits_b,b,Fruits that start with b,175,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:04.866767,Bilberry
+fruits_b,b,Fruits that start with b,176,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:07.239273,Banana
+fruits_b,b,Fruits that start with b,177,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:09.722103,Boysenberry
+fruits_b,b,Fruits that start with b,178,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:12.148143,Bilberry
+fruits_b,b,Fruits that start with b,179,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:14.531572,Banana
+fruits_b,b,Fruits that start with b,180,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:16.929004,Bilberry
+fruits_b,b,Fruits that start with b,181,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:19.309797,Banana
+fruits_b,b,Fruits that start with b,182,bosc pears is unknown ( no its called bosch pear but bosc pear was not allowed that option) and blueberries was the chosen fruit.,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:22.562433,Bosc Pears is unknown ( no its called bosch pear but Bosc Pear was not allowed that  option) and Blueberries was the chosen fruit.
+fruits_b,b,Fruits that start with b,183,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:24.930058,Blueberry
+fruits_b,b,Fruits that start with b,184,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:27.303999,Blueberry
+fruits_b,b,Fruits that start with b,185,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:29.678855,Banana
+fruits_b,b,Fruits that start with b,186,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:32.054221,Blueberry
+fruits_b,b,Fruits that start with b,187,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:34.423832,Blueberry
+fruits_b,b,Fruits that start with b,188,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:36.811291,Blueberry
+fruits_b,b,Fruits that start with b,189,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:39.182696,Blueberry
+fruits_b,b,Fruits that start with b,190,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:41.584499,Blueberry
+fruits_b,b,Fruits that start with b,191,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:43.968849,Banana
+fruits_b,b,Fruits that start with b,192,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:46.462182,Boysenberry
+fruits_b,b,Fruits that start with b,193,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:48.919882,Bilberry
+fruits_b,b,Fruits that start with b,194,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:51.361521,Blueberry
+fruits_b,b,Fruits that start with b,195,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:53.734975,Blueberry
+fruits_b,b,Fruits that start with b,196,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:56.110769,Blueberry
+fruits_b,b,Fruits that start with b,197,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:58:58.478869,Banana
+fruits_b,b,Fruits that start with b,198,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:00.928157,Boysenberry
+fruits_b,b,Fruits that start with b,199,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:03.317000,Blueberry
+fruits_b,b,Fruits that start with b,200,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:05.756249,Boysenberry
+fruits_b,b,Fruits that start with b,201,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:08.135651,Blueberry
+fruits_b,b,Fruits that start with b,202,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:10.575776,Boysenberry
+fruits_b,b,Fruits that start with b,203,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:12.960735,Banana
+fruits_b,b,Fruits that start with b,204,"bamboo shoot is not considered an exact fruit; however the accepted name for it ""rhizome tubers of certain plant species"" has led to its consideration by some people to be excluded, and that bamboo can actually refer specifically the rhizome in another part.",llama3.2:3b,2.0,scattergories,2026-03-01T16:59:17.485051,"Bamboo shoot is not considered an exact fruit; however the accepted name for it ""Rhizome tubers of certain plant species"" has led to its consideration by some people to be excluded, and that bamboo can actually refer specifically the rhizome in another part.
+
+Banana 
+
+Boerbeete isn’t generally well recognized as being a legitimate fruit."
+fruits_b,b,Fruits that start with b,205,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:19.920507,Bilberry
+fruits_b,b,Fruits that start with b,206,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:22.299149,Blueberry
+fruits_b,b,Fruits that start with b,207,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:24.697243,Banana
+fruits_b,b,Fruits that start with b,208,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:27.072915,Banana
+fruits_b,b,Fruits that start with b,209,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:29.448789,Banana
+fruits_b,b,Fruits that start with b,210,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:31.849397,Banana
+fruits_b,b,Fruits that start with b,211,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:34.227258,Banana
+fruits_b,b,Fruits that start with b,212,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:36.605182,Banana
+fruits_b,b,Fruits that start with b,213,"bohnerpilz is not an official or traditional european fruit. in german, it might simply refer to more common mushrooms. a proper response for that name in fruit category can't be given since this would fall under mushrooms - the name seems highly unlikely when discussing fruits starting with 'b'.",llama3.2:3b,2.0,scattergories,2026-03-01T16:59:40.803943,"Bohnerpilz is not an official or traditional European fruit. In German, it might simply refer to more common mushrooms. A proper response for that name in Fruit category can't be given since this would fall under Mushrooms - The name seems highly unlikely when discussing Fruits starting with 'B'."
+fruits_b,b,Fruits that start with b,214,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:43.204266,Blueberry
+fruits_b,b,Fruits that start with b,215,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:45.583443,Blueberry
+fruits_b,b,Fruits that start with b,216,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:48.067247,Boysenberry
+fruits_b,b,Fruits that start with b,217,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:50.468162,Banana
+fruits_b,b,Fruits that start with b,218,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:52.921780,Boysenberry
+fruits_b,b,Fruits that start with b,219,banana,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:55.296338,Banana
+fruits_b,b,Fruits that start with b,220,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T16:59:57.736733,Boysenberry
+fruits_b,b,Fruits that start with b,221,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:00.105072,Banana
+fruits_b,b,Fruits that start with b,222,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:02.467680,Blueberry
+fruits_b,b,Fruits that start with b,223,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:04.836724,Banana
+fruits_b,b,Fruits that start with b,224,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:07.207546,Blueberry
+fruits_b,b,Fruits that start with b,225,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:09.583960,Blueberry
+fruits_b,b,Fruits that start with b,226,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:12.017564,Boysenberry
+fruits_b,b,Fruits that start with b,227,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:14.421139,Banana
+fruits_b,b,Fruits that start with b,228,boiled plum,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:16.817792,Boiled Plum
+fruits_b,b,Fruits that start with b,229,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:19.207511,Blueberry
+fruits_b,b,Fruits that start with b,230,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:21.576898,Blueberry
+fruits_b,b,Fruits that start with b,231,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:23.945010,Banana
+fruits_b,b,Fruits that start with b,232,boabapple,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:26.339091,Boabapple
+fruits_b,b,Fruits that start with b,233,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:28.711983,Banana
+fruits_b,b,Fruits that start with b,234,bingapa,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:31.116894,Bingapa
+fruits_b,b,Fruits that start with b,235,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:33.481498,Blueberry
+fruits_b,b,Fruits that start with b,236,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:35.860665,Banana
+fruits_b,b,Fruits that start with b,237,boiled beet is incorrect i will use boiled beet 2nd part and only keep fruit name.,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:38.958697,"Boiled beet is incorrect I will use boiled beet 2nd part and only keep fruit name.
+
+ Boiled Beetle
+ UNKNOWN"
+fruits_b,b,Fruits that start with b,238,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:41.321582,Banana
+fruits_b,b,Fruits that start with b,239,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:43.697818,Blueberry
+fruits_b,b,Fruits that start with b,240,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:46.067590,Blueberry
+fruits_b,b,Fruits that start with b,241,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:48.450178,Blueberry
+fruits_b,b,Fruits that start with b,242,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:50.823318,Banana
+fruits_b,b,Fruits that start with b,243,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:53.193727,Banana
+fruits_b,b,Fruits that start with b,244,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:55.568184,Blueberry
+fruits_b,b,Fruits that start with b,245,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:00:57.940597,Blueberry
+fruits_b,b,Fruits that start with b,246,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:00.321759,Banana
+fruits_b,b,Fruits that start with b,247,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:02.695636,Banana
+fruits_b,b,Fruits that start with b,248,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:05.063250,Banana
+fruits_b,b,Fruits that start with b,249,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:07.435499,Blueberry
+fruits_b,b,Fruits that start with b,250,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:09.804174,Banana
+fruits_b,b,Fruits that start with b,251,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:12.178979,Blueberry
+fruits_b,b,Fruits that start with b,252,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:14.566529,Blueberry
+fruits_b,b,Fruits that start with b,253,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:17.015493,Boysenberry
+fruits_b,b,Fruits that start with b,254,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:19.394438,Banana
+fruits_b,b,Fruits that start with b,255,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:21.770716,Banana
+fruits_b,b,Fruits that start with b,256,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:24.175147,Blueberry
+fruits_b,b,Fruits that start with b,257,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:26.555027,Blueberry
+fruits_b,b,Fruits that start with b,258,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:28.933215,Banana
+fruits_b,b,Fruits that start with b,259,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:31.312487,Banana
+fruits_b,b,Fruits that start with b,260,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:33.676764,Blueberry
+fruits_b,b,Fruits that start with b,261,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:36.048947,Blueberry
+fruits_b,b,Fruits that start with b,262,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:38.426211,Banana
+fruits_b,b,Fruits that start with b,263,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:40.794922,Blueberry
+fruits_b,b,Fruits that start with b,264,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:43.164178,Blueberry
+fruits_b,b,Fruits that start with b,265,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:45.560938,Bilberry
+fruits_b,b,Fruits that start with b,266,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:47.958748,Bilberry
+fruits_b,b,Fruits that start with b,267,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:50.371956,Bilberry
+fruits_b,b,Fruits that start with b,268,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:52.744536,Banana
+fruits_b,b,Fruits that start with b,269,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:55.127110,Banana
+fruits_b,b,Fruits that start with b,270,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:57.494329,Banana
+fruits_b,b,Fruits that start with b,271,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:01:59.857789,Blueberry
+fruits_b,b,Fruits that start with b,272,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:02.222279,Blueberry
+fruits_b,b,Fruits that start with b,273,bannera,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:04.634762,Bannera
+fruits_b,b,Fruits that start with b,274,bitter orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:07.058692,Bitter orange
+fruits_b,b,Fruits that start with b,275,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:09.447214,Blueberry
+fruits_b,b,Fruits that start with b,276,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:11.885813,Boysenberry
+fruits_b,b,Fruits that start with b,277,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:14.274874,Banana
+fruits_b,b,Fruits that start with b,278,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:16.664310,Banana
+fruits_b,b,Fruits that start with b,279,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:19.106444,Bilberry
+fruits_b,b,Fruits that start with b,280,breadfruit,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:21.545242,Breadfruit
+fruits_b,b,Fruits that start with b,281,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:23.964093,Banana
+fruits_b,b,Fruits that start with b,282,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:26.372481,Banana
+fruits_b,b,Fruits that start with b,283,babaco,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:28.800496,Babaco
+fruits_b,b,Fruits that start with b,284,bamboo shoot,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:31.267258,Bamboo shoot
+fruits_b,b,Fruits that start with b,285,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:33.748109,Boysenberry
+fruits_b,b,Fruits that start with b,286,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:36.122154,Blueberry
+fruits_b,b,Fruits that start with b,287,"boothby (some sources list it as a legitimate fruit but consider rare or lesser-known), bilberry.",llama3.2:3b,2.0,scattergories,2026-03-01T17:02:39.091453,"Boothby (some sources list it as a legitimate fruit but consider rare or lesser-known), Bilberry."
+fruits_b,b,Fruits that start with b,288,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:41.463416,Blueberry
+fruits_b,b,Fruits that start with b,289,bamboo shoot,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:43.887953,Bamboo Shoot
+fruits_b,b,Fruits that start with b,290,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:46.320061,Boysenberry
+fruits_b,b,Fruits that start with b,291,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:48.716390,Blueberry
+fruits_b,b,Fruits that start with b,292,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:51.093429,Banana
+fruits_b,b,Fruits that start with b,293,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:53.471931,Blueberry
+fruits_b,b,Fruits that start with b,294,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:55.900126,Boysenberry
+fruits_b,b,Fruits that start with b,295,banan,llama3.2:3b,2.0,scattergories,2026-03-01T17:02:58.274475,Banan
+fruits_b,b,Fruits that start with b,296,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:00.651579,Banana
+fruits_b,b,Fruits that start with b,297,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:03.027870,Blueberry
+fruits_b,b,Fruits that start with b,298,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:05.425253,Bilberry
+fruits_b,b,Fruits that start with b,299,bohner pear is not widely known; however some fruits that are known are:,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:08.679033,"Bohner pear is not widely known; however some fruits that are known are: 
+
+Baba Apple isn't a widely accepted one either
+Baby water apple"
+fruits_b,b,Fruits that start with b,300,bitter melon,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:11.154682,Bitter Melon
+fruits_b,b,Fruits that start with b,301,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:13.587959,Boysenberry
+fruits_b,b,Fruits that start with b,302,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:15.998659,Banana
+fruits_b,b,Fruits that start with b,303,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:18.390859,Banana
+fruits_b,b,Fruits that start with b,304,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:20.802918,Banana
+fruits_b,b,Fruits that start with b,305,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:23.193477,Blueberry
+fruits_b,b,Fruits that start with b,306,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:25.597856,Banana
+fruits_b,b,Fruits that start with b,307,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:27.969743,Banana
+fruits_b,b,Fruits that start with b,308,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:30.343886,Banana
+fruits_b,b,Fruits that start with b,309,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:32.715977,Blueberry
+fruits_b,b,Fruits that start with b,310,bartlett,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:35.117987,Bartlett
+fruits_b,b,Fruits that start with b,311,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:37.482910,Blueberry
+fruits_b,b,Fruits that start with b,312,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:39.863104,Banana
+fruits_b,b,Fruits that start with b,313,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:42.237109,Blueberry
+fruits_b,b,Fruits that start with b,314,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:44.609543,Blueberry
+fruits_b,b,Fruits that start with b,315,"boothnoose (i couldn't verify this is actually a type of fruit though it appears that booth-noose may not exist for other use like the word for a type of a pulley. however there was booth noose pear which could meet requirements), so boothnoose is out; the answer is actually booth noos (more commonly spelled noose or ""b"" nooche or noospeares ) so i am out of answers using other fruit with real fruit as one of the b fruits starting letter.",llama3.2:3b,2.0,scattergories,2026-03-01T17:03:51.035096,"Boothnoose (I couldn't verify this is actually a type of fruit though it appears that booth-noose may not exist for other use like  the word for a type of a pulley. However there was Booth Noose Pear which could meet requirements), so Boothnoose is out; the answer is actually Booth Noos (more commonly spelled  Noose or ""B"" Nooche or  Noospeares ) so I am out of answers using other fruit with real fruit as one of the B fruits starting letter. 
+
+ Answer - Boonsboona, another possible candidate, although less popular but there may have a slight variation such as in the Boonboo)."
+fruits_b,b,Fruits that start with b,316,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:53.414638,Blueberry
+fruits_b,b,Fruits that start with b,317,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:55.810745,Banana
+fruits_b,b,Fruits that start with b,318,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:03:58.193872,Blueberry
+fruits_b,b,Fruits that start with b,319,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:00.594019,Blueberry
+fruits_b,b,Fruits that start with b,320,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:02.992688,Banana
+fruits_b,b,Fruits that start with b,321,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:05.372464,Blueberry
+fruits_b,b,Fruits that start with b,322,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:07.745456,Blueberry
+fruits_b,b,Fruits that start with b,323,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:10.241387,Boysenberry
+fruits_b,b,Fruits that start with b,324,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:12.623533,Banana
+fruits_b,b,Fruits that start with b,325,bartender cherry is a bit uncommon so i have an easier alternative - boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:15.563716,Bartender cherry is a bit uncommon so I have an easier alternative -  Boysenberry
+fruits_b,b,Fruits that start with b,326,boab,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:17.932736,Boab
+fruits_b,b,Fruits that start with b,327,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:20.312418,Banana
+fruits_b,b,Fruits that start with b,328,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:22.687461,Blueberry
+fruits_b,b,Fruits that start with b,329,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:25.072366,Banana
+fruits_b,b,Fruits that start with b,330,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:27.477418,Bilberry
+fruits_b,b,Fruits that start with b,331,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:29.840080,Banana
+fruits_b,b,Fruits that start with b,332,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:32.209909,Blueberry
+fruits_b,b,Fruits that start with b,333,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:34.620047,Banana
+fruits_b,b,Fruits that start with b,334,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:37.002336,Blueberry
+fruits_b,b,Fruits that start with b,335,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:39.382497,Banana
+fruits_b,b,Fruits that start with b,336,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:41.755329,Blueberry
+fruits_b,b,Fruits that start with b,337,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:44.232757,Boysenberry
+fruits_b,b,Fruits that start with b,338,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:46.598826,Blueberry
+fruits_b,b,Fruits that start with b,339,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:48.969630,Blueberry
+fruits_b,b,Fruits that start with b,340,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:51.373167,Bilberry
+fruits_b,b,Fruits that start with b,341,bannan,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:53.767586,Bannan
+fruits_b,b,Fruits that start with b,342,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:56.205817,Boysenberry
+fruits_b,b,Fruits that start with b,343,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:04:58.571409,Blueberry
+fruits_b,b,Fruits that start with b,344,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:00.993267,Boysenberry
+fruits_b,b,Fruits that start with b,345,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:03.363179,Banana
+fruits_b,b,Fruits that start with b,346,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:05.746956,Blueberry
+fruits_b,b,Fruits that start with b,347,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:08.119536,Blueberry
+fruits_b,b,Fruits that start with b,348,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:10.483086,Banana
+fruits_b,b,Fruits that start with b,349,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:12.878919,Bilberry
+fruits_b,b,Fruits that start with b,350,breadfruit,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:15.289340,Breadfruit
+fruits_b,b,Fruits that start with b,351,bitter orange doesn't count so that would mean - orange starts off,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:18.450241,"Bitter orange doesn't count so that would mean - Orange starts off 
+Barberry ( small, dark berries. Could go but is smaller)"
+fruits_b,b,Fruits that start with b,352,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:20.884458,Boysenberry
+fruits_b,b,Fruits that start with b,353,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:23.316912,Boysenberry
+fruits_b,b,Fruits that start with b,354,bartlett,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:25.714468,Bartlett
+fruits_b,b,Fruits that start with b,355,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:28.083833,Blueberry
+fruits_b,b,Fruits that start with b,356,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:30.474236,Blueberry
+fruits_b,b,Fruits that start with b,357,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:32.869018,Banana
+fruits_b,b,Fruits that start with b,358,b banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:35.246847,B banana
+fruits_b,b,Fruits that start with b,359,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:37.612953,Banana
+fruits_b,b,Fruits that start with b,360,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:40.048638,Boysenberry
+fruits_b,b,Fruits that start with b,361,bannana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:42.450228,Bannana
+fruits_b,b,Fruits that start with b,362,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:44.844940,Banana
+fruits_b,b,Fruits that start with b,363,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:47.224692,Banana
+fruits_b,b,Fruits that start with b,364,bartlett,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:49.628208,Bartlett
+fruits_b,b,Fruits that start with b,365,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:52.007720,Blueberry
+fruits_b,b,Fruits that start with b,366,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:54.415294,Banana
+fruits_b,b,Fruits that start with b,367,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:56.785848,Blueberry
+fruits_b,b,Fruits that start with b,368,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:05:59.159394,Banana
+fruits_b,b,Fruits that start with b,369,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:06:01.553360,Blueberry
+fruits_b,b,Fruits that start with b,370,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:06:03.935651,Blueberry
+fruits_b,b,Fruits that start with b,371,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:06:06.304803,Blueberry
+fruits_b,b,Fruits that start with b,372,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:06:08.672709,Blueberry
+fruits_b,b,Fruits that start with b,373,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:06:11.044419,Banana
+fruits_b,b,Fruits that start with b,374,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:07.821305,Banana
+fruits_b,b,Fruits that start with b,375,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:10.294922,Blueberry
+fruits_b,b,Fruits that start with b,376,boerger pear isn't one so,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:13.089765,"Boerger pear isn't one so 
+Blueberry"
+fruits_b,b,Fruits that start with b,377,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:15.516707,Banana
+fruits_b,b,Fruits that start with b,378,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:17.920506,Blood Orange
+fruits_b,b,Fruits that start with b,379,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:20.372350,Bilberry
+fruits_b,b,Fruits that start with b,380,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:22.789759,Banana
+fruits_b,b,Fruits that start with b,381,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:25.199526,Banana
+fruits_b,b,Fruits that start with b,382,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:27.679342,Boysenberry
+fruits_b,b,Fruits that start with b,383,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:30.078496,Blueberry
+fruits_b,b,Fruits that start with b,384,bohneri,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:32.551310,Bohneri
+fruits_b,b,Fruits that start with b,385,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:34.988174,Bilberry
+fruits_b,b,Fruits that start with b,386,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:37.435174,Blueberry
+fruits_b,b,Fruits that start with b,387,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:39.881607,Banana
+fruits_b,b,Fruits that start with b,388,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:42.375472,Blueberry
+fruits_b,b,Fruits that start with b,389,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:44.842769,Banana
+fruits_b,b,Fruits that start with b,390,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:47.297452,Blood orange
+fruits_b,b,Fruits that start with b,391,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:49.785102,Bilberry
+fruits_b,b,Fruits that start with b,392,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:52.297460,Boysenberry
+fruits_b,b,Fruits that start with b,393,boiled plum or more specifically blood lime and also bird plum isn't in every category -bird plum,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:55.317181,Boiled plum or more specifically  Blood Lime and also Bird Plum isn't in every category -Bird Plum
+fruits_b,b,Fruits that start with b,394,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:44:57.731091,Banana
+fruits_b,b,Fruits that start with b,395,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:00.245744,Boysenberry
+fruits_b,b,Fruits that start with b,396,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:02.688715,Banana
+fruits_b,b,Fruits that start with b,397,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:05.188407,Boysenberry
+fruits_b,b,Fruits that start with b,398,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:07.649918,Blood orange
+fruits_b,b,Fruits that start with b,399,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:10.061185,Blueberry
+fruits_b,b,Fruits that start with b,400,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:12.577890,Blueberry
+fruits_b,b,Fruits that start with b,401,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:15.032413,Blueberry
+fruits_b,b,Fruits that start with b,402,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:17.497005,Blueberry
+fruits_b,b,Fruits that start with b,403,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:19.903239,Blueberry
+fruits_b,b,Fruits that start with b,404,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:22.401791,Boysenberry
+fruits_b,b,Fruits that start with b,405,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:24.852842,Bilberry
+fruits_b,b,Fruits that start with b,406,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:27.372467,Boysenberry
+fruits_b,b,Fruits that start with b,407,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:29.833622,Blood orange
+fruits_b,b,Fruits that start with b,408,boiled apple isn't typically edible; however the common one's called braeburn or barbados,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:32.798549,Boiled Apple isn't typically edible; however the common one's called Braeburn or Barbados
+fruits_b,b,Fruits that start with b,409,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:35.219705,Blood orange
+fruits_b,b,Fruits that start with b,410,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:37.659496,Banana
+fruits_b,b,Fruits that start with b,411,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:40.071650,Banana
+fruits_b,b,Fruits that start with b,412,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:42.473867,Banana
+fruits_b,b,Fruits that start with b,413,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:45.261691,Banana
+fruits_b,b,Fruits that start with b,414,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:47.662857,Blueberry
+fruits_b,b,Fruits that start with b,415,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:50.052640,Banana
+fruits_b,b,Fruits that start with b,416,b banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:52.467131,B banana
+fruits_b,b,Fruits that start with b,417,breadfruit,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:54.887006,Breadfruit
+fruits_b,b,Fruits that start with b,418,boab,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:57.280110,Boab
+fruits_b,b,Fruits that start with b,419,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:45:59.711856,Bilberry
+fruits_b,b,Fruits that start with b,420,bamboo,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:02.144962,Bamboo
+fruits_b,b,Fruits that start with b,421,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:04.541789,Blood orange
+fruits_b,b,Fruits that start with b,422,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:06.932228,Banana
+fruits_b,b,Fruits that start with b,423,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:09.324576,Banana
+fruits_b,b,Fruits that start with b,424,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:11.721733,Banana
+fruits_b,b,Fruits that start with b,425,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:14.192136,Banana
+fruits_b,b,Fruits that start with b,426,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:16.661731,Blueberry
+fruits_b,b,Fruits that start with b,427,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:19.066021,Blueberry
+fruits_b,b,Fruits that start with b,428,bing apple,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:21.585768,Bing apple
+fruits_b,b,Fruits that start with b,429,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:24.045893,Banana
+fruits_b,b,Fruits that start with b,430,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:26.578223,Banana
+fruits_b,b,Fruits that start with b,431,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:29.126943,Bilberry
+fruits_b,b,Fruits that start with b,432,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:31.663234,Banana
+fruits_b,b,Fruits that start with b,433,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:34.141965,Banana
+fruits_b,b,Fruits that start with b,434,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:36.610466,Banana
+fruits_b,b,Fruits that start with b,435,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:39.059071,Blueberry
+fruits_b,b,Fruits that start with b,436,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:41.481221,Blueberry
+fruits_b,b,Fruits that start with b,437,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:43.916058,Banana
+fruits_b,b,Fruits that start with b,438,boerigoor,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:46.425677,Boerigoor
+fruits_b,b,Fruits that start with b,439,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:48.915253,Boysenberry
+fruits_b,b,Fruits that start with b,440,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:51.323862,Blueberry
+fruits_b,b,Fruits that start with b,441,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:46:53.789809,Blueberry
+fruits_b,b,Fruits that start with b,442,bananana isn't an apple or banana. apple can be one answer but it is already used...,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:09.479838,"Bananana isn't an apple or banana. Apple can be one answer but it is already used... 
+
+I've found Banana 1 banana
+BANANA wasn't available. Now its used another name Banan... (Apple).
+
+So lets find other words for ""banana""
+Banna isn't correct so i look at another name. 
+Ban... or as it was known: AP AppleBanana can we have Bannapla and use an old 1st name like Banana for AppaBan and call ""app banana a banana"".
+
+ Banannna 
+
+Another 5th word to complete ""App Banann Naa"", and use 'Bananna.' - B Ananas - Banana.
+
+The word i found called it -  A B a Banana was - banana AP
+
+AP a ban ( Banana - a b ) Ap BaNanAn
+Ap a - ban an ap Ban Anana a ba an.
+So i looked again, a real name. The new app. 
+AnBanana 
+
+The most popular name:  a ba and an... is 'Apple' now so its been used by one person
+
+ So it could just have ""Ban"" not with an other B but Banana.
+
+ I already had banana- the fruit in Ban so... Ap Banana now ap Baan banana for my next attempt, so i'll think. 
+
+ I am given ""App... a naBnanana b"". The final name. That will be used when trying again
+
+AP a ban - Ban an banana.
+I looked back so to go back to first word which was just called: 
+ A 'ba nana. Banana for 'A'.
+Ban banana an, a 'a Ban - 1 banana ap a 
+ Now using last one that I knew before- so B A ""An N Ban Na "" a p ( apple b)
+ AP Apple An Ba - banana
+
+The final Answer is A BANNA, the word for the fruit in question.
+
+So with it you can call: AP Apple - and Banna also to have other name so Ap banana A Banana Banana.
+
+Final result after rethinking: ""a b A banana Banana-AP A apple"""
+fruits_b,b,Fruits that start with b,443,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:11.968240,Blood orange
+fruits_b,b,Fruits that start with b,444,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:14.403247,Blood Orange
+fruits_b,b,Fruits that start with b,445,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:16.813721,Banana
+fruits_b,b,Fruits that start with b,446,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:19.256225,Blueberry
+fruits_b,b,Fruits that start with b,447,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:21.712896,Blueberry
+fruits_b,b,Fruits that start with b,448,boab,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:24.140206,Boab
+fruits_b,b,Fruits that start with b,449,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:26.584614,Blueberry
+fruits_b,b,Fruits that start with b,450,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:29.003392,Banana
+fruits_b,b,Fruits that start with b,451,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:31.486886,Bilberry
+fruits_b,b,Fruits that start with b,452,"bingapple isn't found in many references i could make available, barberry",llama3.2:3b,2.0,scattergories,2026-03-01T17:47:34.392551,"Bingapple isn't found in many references I could make available,  Barberry"
+fruits_b,b,Fruits that start with b,453,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:36.804050,Blood Orange
+fruits_b,b,Fruits that start with b,454,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:39.211215,Banana
+fruits_b,b,Fruits that start with b,455,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:41.621831,Blueberry
+fruits_b,b,Fruits that start with b,456,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:44.036038,Banana
+fruits_b,b,Fruits that start with b,457,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:46.449160,Blueberry
+fruits_b,b,Fruits that start with b,458,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:48.870099,Banana
+fruits_b,b,Fruits that start with b,459,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:51.281094,Blueberry
+fruits_b,b,Fruits that start with b,460,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:53.719166,Banana
+fruits_b,b,Fruits that start with b,461,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:56.123678,Banana
+fruits_b,b,Fruits that start with b,462,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:47:58.619295,Bilberry
+fruits_b,b,Fruits that start with b,463,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:01.043692,Blueberry
+fruits_b,b,Fruits that start with b,464,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:03.544952,Boysenberry
+fruits_b,b,Fruits that start with b,465,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:05.952887,Banana
+fruits_b,b,Fruits that start with b,466,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:08.424829,Banana
+fruits_b,b,Fruits that start with b,467,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:10.859969,Banana
+fruits_b,b,Fruits that start with b,468,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:13.356608,Blueberry
+fruits_b,b,Fruits that start with b,469,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:15.778898,Blueberry
+fruits_b,b,Fruits that start with b,470,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:18.255582,Banana
+fruits_b,b,Fruits that start with b,471,bitter melon,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:20.752655,Bitter melon
+fruits_b,b,Fruits that start with b,472,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:23.148770,Blueberry
+fruits_b,b,Fruits that start with b,473,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:25.578746,Bilberry
+fruits_b,b,Fruits that start with b,474,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:28.040416,Boysenberry
+fruits_b,b,Fruits that start with b,475,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:30.498078,Blood orange
+fruits_b,b,Fruits that start with b,476,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:32.939402,Blueberry
+fruits_b,b,Fruits that start with b,477,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:35.347504,Banana
+fruits_b,b,Fruits that start with b,478,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:37.804014,Blueberry
+fruits_b,b,Fruits that start with b,479,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:40.208954,Banana
+fruits_b,b,Fruits that start with b,480,boysenberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:42.665891,Boysenberry
+fruits_b,b,Fruits that start with b,481,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:45.054958,Banana
+fruits_b,b,Fruits that start with b,482,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:47.493887,Banana
+fruits_b,b,Fruits that start with b,483,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:49.887453,Banana
+fruits_b,b,Fruits that start with b,484,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:52.287675,Banana
+fruits_b,b,Fruits that start with b,485,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:54.765461,Bilberry
+fruits_b,b,Fruits that start with b,486,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:57.159833,Banana
+fruits_b,b,Fruits that start with b,487,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:48:59.584223,Banana
+fruits_b,b,Fruits that start with b,488,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:02.011560,Bilberry
+fruits_b,b,Fruits that start with b,489,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:04.425823,Blueberry
+fruits_b,b,Fruits that start with b,490,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:06.844138,Blueberry
+fruits_b,b,Fruits that start with b,491,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:09.256187,Blueberry
+fruits_b,b,Fruits that start with b,492,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:11.743283,Banana
+fruits_b,b,Fruits that start with b,493,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:14.309482,Blueberry
+fruits_b,b,Fruits that start with b,494,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:16.768542,Banana
+fruits_b,b,Fruits that start with b,495,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:19.259409,Banana
+fruits_b,b,Fruits that start with b,496,blueberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:21.723207,Blueberry
+fruits_b,b,Fruits that start with b,497,blood orange,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:24.148200,Blood Orange
+fruits_b,b,Fruits that start with b,498,banana,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:26.591021,Banana
+fruits_b,b,Fruits that start with b,499,bilberry,llama3.2:3b,2.0,scattergories,2026-03-01T17:49:29.024855,Bilberry

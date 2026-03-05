@@ -1,0 +1,4 @@
+player_id,total_rows,valid_rows,blank_rows,collision_rows,score_sum,valid_rate,blank_rate,collision_rate,score_rate
+answers_llama3.2_3b_llama_temp_0.8_topk_40_np_10_strict,3200,2678,0,310,2368,0.836875,0.000000,0.096875,0.740000
+answers_mistral_7b_mistral_temp_0.8_topk_40_np_10_strict,3200,1922,0,310,1612,0.600625,0.000000,0.096875,0.503750
+__overall__,6400,4600,0,620,3980,0.718750,0.000000,0.096875,0.621875
